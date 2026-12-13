@@ -1,0 +1,43 @@
+name: "Propose a paper"
+description: "A paper that few others are like. It is read for the next monthly release."
+title: "Paper: "
+labels: ["propose a paper"]
+body:
+  - type: input
+    id: link
+    attributes:
+      label: "Link to the paper"
+      description: "A DOI or an arXiv page."
+    validations:
+      required: true
+  - type: dropdown
+    id: rare_by
+    attributes:
+      label: "What makes it rare"
+      options:
+        - "Small asset class"
+        - "Geography"
+        - "Market structure"
+        - "Size"
+        - "Method"
+        - "Computation"
+        - "Seasonality"
+        - "Regime"
+        - "Event dependency"
+        - "Operations"
+        - "Data"
+        - "Regulation"
+        - "One actor"
+        - "Research design"
+        - "Cause"
+        - "What is ranked"
+        - "Signal"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Why it is rare"
+      description: "One line, in your own words."
+    validations:
+      required: false

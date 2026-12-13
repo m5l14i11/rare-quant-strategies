@@ -1,0 +1,53 @@
+axis,key,label
+family,value,Value
+family,momentum,Momentum
+family,trend,Trend following
+family,carry,Carry
+family,defensive,Defensive
+family,quality,Quality
+family,profitability,Profitability
+family,investment,Investment
+family,growth,Growth
+family,size,Size
+family,reversal,Reversal
+family,seasonality,Seasonality
+family,liquidity,Liquidity
+family,volatility_premium,Volatility premium
+family,event,Event
+family,earnings_momentum,Earnings momentum
+family,arbitrage,Arbitrage
+family,macro,Macro
+family,sentiment,Sentiment
+family,flows,Flows
+family,lead_lag,Lead-lag
+family,multi_factor,Multi-factor
+family,learned_signal,Learned signal
+asset_class,equities,Equities
+asset_class,equity_indices,Equity indices
+asset_class,volatility_options,Volatility and options
+asset_class,rates,Rates
+asset_class,credit,Credit
+asset_class,fx,Currencies
+asset_class,commodities,Commodities
+asset_class,crypto,Crypto
+asset_class,multi_asset,Multi-asset
+asset_class,real_estate,Real estate
+asset_class,prediction_markets,Prediction markets
+asset_class,other,Other
+rare_by,small_asset_class,Small asset class
+rare_by,geography,Geography
+rare_by,market_structure,Market structure
+rare_by,size,Size
+rare_by,method_complexity,Method
+rare_by,computational_complexity,Computation
+rare_by,seasonality,Seasonality
+rare_by,regime,Regime
+rare_by,event,Event dependency
+rare_by,operational_complexity,Operations
+rare_by,data,Data
+rare_by,regulation,Regulation
+rare_by,one_actor,One actor
+rare_by,research_design,Research design
+rare_by,cause,Cause
+rare_by,what_is_ranked,What is ranked
+rare_by,signal_definition,Signal

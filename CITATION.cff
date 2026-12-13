@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Rare academic trading-strategy papers"
+version: "v2026.12"
+date-released: "2026-12-13"
+authors:
+  - family-names: "Fedotenkov"
+    given-names: "Aleksei"
+    affiliation: "MarketGraphs Ltd"
+    orcid: "https://orcid.org/0009-0007-4079-115X"
+doi: "10.5281/zenodo.25160842"
+abstract: "59 papers from the MarketGraphs Praxis library of over 6,000. A paper is rare when few other papers in its asset class are like it. Each one comes with the reason it is rare, in our own words."
+license: "CC-BY-4.0"
+url: "https://github.com/market-graphs/rare-quant-strategies"
+repository-code: "https://github.com/market-graphs/rare-quant-strategies"
+keywords:
+  - quantitative finance
+  - quant
+  - systematic trading
+  - trading strategies
+  - algorithmic trading
+  - factor investing
+  - market anomalies
+  - asset pricing
+  - academic papers
+  - research papers
+  - equities
+  - dataset

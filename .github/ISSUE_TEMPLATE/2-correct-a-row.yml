@@ -1,0 +1,32 @@
+name: "Correct a row"
+description: "A title, a year, a tag, a reason or a link that is wrong."
+title: "Correct: "
+labels: ["correct a row"]
+body:
+  - type: input
+    id: paper
+    attributes:
+      label: "The paper"
+      description: "Its link or its title."
+    validations:
+      required: true
+  - type: dropdown
+    id: what
+    attributes:
+      label: "What is wrong"
+      options:
+        - "Title"
+        - "Year"
+        - "Asset class"
+        - "Strategy family"
+        - "Rare by"
+        - "Why"
+        - "Link"
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: "What it should be"
+    validations:
+      required: true

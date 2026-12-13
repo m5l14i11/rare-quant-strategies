@@ -1,0 +1,41 @@
+{
+  "title": "Rare academic trading-strategy papers",
+  "upload_type": "dataset",
+  "description": "<p>59 papers from the MarketGraphs Praxis library of over 6,000. A paper is rare when few other papers in its asset class are like it. Each one comes with the reason it is rare, in our own words.</p><p>The licence covers our tags, our selection and our words. Titles, links and years are facts.</p><p>The repository: https://github.com/market-graphs/rare-quant-strategies. The library: https://market-graphs.com/praxis.</p>",
+  "creators": [
+    {
+      "name": "Fedotenkov, Aleksei",
+      "affiliation": "MarketGraphs Ltd",
+      "orcid": "0009-0007-4079-115X"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "quantitative finance",
+    "quant",
+    "systematic trading",
+    "trading strategies",
+    "algorithmic trading",
+    "factor investing",
+    "market anomalies",
+    "asset pricing",
+    "academic papers",
+    "research papers",
+    "equities",
+    "dataset"
+  ],
+  "version": "v2026.12",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/market-graphs/rare-quant-strategies",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/market-graphs/rare-quant-strategies",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ]
+}

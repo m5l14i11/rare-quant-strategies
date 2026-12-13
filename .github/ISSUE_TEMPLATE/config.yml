@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Vote"
+    url: https://github.com/market-graphs/rare-quant-strategies/issues?q=is%3Aissue+is%3Aopen+label%3Avote+sort%3Areactions-%2B1-desc
+    about: "Which asset class should we read next? Open one and give it a thumbs up."

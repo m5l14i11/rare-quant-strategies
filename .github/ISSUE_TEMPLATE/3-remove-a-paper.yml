@@ -1,0 +1,31 @@
+name: "Remove a paper"
+description: "For an author, a publisher or any other holder of rights. Answered within one month."
+title: "Remove: "
+labels: ["remove a paper"]
+body:
+  - type: markdown
+    attributes:
+      value: "This form is public. To ask in private, write to alex@market-graphs.com."
+  - type: input
+    id: paper
+    attributes:
+      label: "The paper"
+      description: "Its link or its title."
+    validations:
+      required: true
+  - type: dropdown
+    id: who
+    attributes:
+      label: "You are"
+      options:
+        - "An author"
+        - "The publisher"
+        - "Another holder of rights"
+    validations:
+      required: true
+  - type: textarea
+    id: note
+    attributes:
+      label: "Anything we should know"
+    validations:
+      required: false
