@@ -4,6 +4,8 @@
 
 59 papers from the MarketGraphs Praxis library of over 6,000. A paper is rare when few other papers in its asset class are like it. Each one comes with the reason it is rare, in our own words. Up to 50 new papers every month, one strategy family of an asset class at a time.
 
+Our MCP with 91 more variables, such as costs, inputs, and turnover, to sort & reproduce papers on: https://market-graphs.com/praxis
+
 ## Take part
 
 Which asset class should we read next? Open one and give it a thumbs up. [All votes](https://github.com/market-graphs/rare-quant-strategies/issues?q=is%3Aissue+is%3Aopen+label%3Avote+sort%3Areactions-%2B1-desc)
